@@ -1,0 +1,16 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Run Hotel Reservation System",
+            "request": "launch",
+            "mainClass": "src.Main",
+            "projectName": "CodeAlpha_HotelReservationSystem",
+            "classPaths": ["${workspaceFolder}/out"],
+            "vmArgs": "-Dfile.encoding=UTF-8 -Dstdout.encoding=UTF-8",
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}"
+        }
+    ]
+}

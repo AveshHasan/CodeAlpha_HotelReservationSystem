@@ -1,0 +1,18 @@
+# Hotel Reservation System — .gitignore
+
+# Compiled class files
+*.class
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+*.swp
+
+# Build output
+out/
+build/

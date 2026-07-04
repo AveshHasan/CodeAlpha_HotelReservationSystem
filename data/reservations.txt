@@ -1,0 +1,1 @@
+# bookingId,guest(name|email|phone),roomNumber,checkIn,checkOut,paymentStatus
